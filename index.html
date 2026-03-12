@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 我们的时光之旅 - Love Album</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- 背景装饰 -->
+    <div class="background-decoration">
+        <span class="heart">❤️</span>
+        <span class="heart">💕</span>
+        <span class="heart">✨</span>
+        <span class="heart">🌹</span>
+    </div>
+
+    <!-- 音乐播放器 -->
+    <div class="music-player">
+        <button id="playBtn" class="play-btn" title="播放/暂停">▶️</button>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+        <div class="controls">
+            <span class="current-song">选择一首你们喜欢的歌...</span>
+            <input type="file" id="audioUpload" accept="audio/*" style="display: none;">
+            <button id="uploadBtn" class="upload-btn">📁 上传音乐</button>
+        </div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 标题区域 -->
+        <header class="header">
+            <h1 class="title">🌸 我们的时光之旅 💕</h1>
+            <p class="subtitle">每一张照片，都是我们爱的证明</p>
+            <div class="couple-dates">
+                <span class="date-badge">相识</span>
+                <span class="date-divider">❄️</span>
+                <span class="date-badge">相知</span>
+                <span class="date-divider">☀️</span>
+                <span class="date-badge">相守</span>
+            </div>
+        </header>
+
+        <!-- 相册网格 -->
+        <main class="photo-gallery">
+            <!-- 照片卡片（10 张占位图） -->
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1529619768328-e3a1c37e3d2f?w=400&h=300&fit=crop" 
+                         alt="旅行回忆 1" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">第一次一起去海边 🏖️</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?w=400&h=300&fit=crop" 
+                         alt="旅行回忆 2" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">山间的微风最温柔 🌄</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&h=300&fit=crop" 
+                         alt="旅行回忆 3" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">瑞士的雪山很美，但你更美 🏔️</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400&h=300&fit=crop" 
+                         alt="日常点滴 1" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">周末的早午餐 ☕</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400&h=300&fit=crop" 
+                         alt="日常点滴 2" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">一起散步的小路 🚶‍♀️🚶‍♂️</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=400&h=300&fit=crop" 
+                         alt="日常点滴 3" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">你的笑容是我最大的幸福 😊</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=300&fit=crop" 
+                         alt="旅行回忆 4" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">巴黎铁塔下的约定 🗼</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&h=300&fit=crop" 
+                         alt="旅行回忆 5" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">热带海岛的日子 🏝️</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=300&fit=crop" 
+                         alt="日常点滴 4" class="photo">
+                    <div class="photo-overlay">
+                        <p class="photo-caption">下雨天也美好 ☔</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-card featured">
+                <div class="photo-frame special">
+                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=400&fit=crop" 
+                         alt="我们的合照" class="photo">
+                    <div class="photo-overlay special-overlay">
+                        <p class="photo-caption special-caption">❤️ 最好的风景，是身边的你 ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 留言板 -->
+        <section class="message-board">
+            <h2 class="section-title">💌 爱心留言板</h2>
+            
+            <form id="loveForm" class="love-form">
+                <div class="form-group">
+                    <input type="text" id="senderName" placeholder="你的名字 (昵称)" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <textarea id="messageContent" placeholder="写下一句心里话..." rows="4" required class="form-textarea"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">💕 发送留言</button>
+            </form>
+
+            <div id="messagesList" class="messages-list">
+                <!-- 留言会动态插入这里 -->
+            </div>
+        </section>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>Made with ❤️ for you and your girlfriend</p>
+            <p class="footer-date" id="visitDate"></p>
+        </footer>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
